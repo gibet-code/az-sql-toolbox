@@ -1,0 +1,26 @@
+# Local publisher state; retain between publishes, but do not commit.
+/.az-sql-toolbox-publish-state.json
+
+# Python environments and caches
+/.venv/
+/venv/
+__pycache__/
+*.py[cod]
+/.pytest_cache/
+/.coverage
+/htmlcov/
+
+# Local inputs, exports, logs and credentials
+/inputs/
+/data/
+/exports/
+/reports/
+/cache/
+/secrets/
+/test_output/
+*.csv
+*.parquet
+*.xlsx
+*.log
+.env
+.env.*
